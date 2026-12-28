@@ -396,6 +396,8 @@ page = f"""<!DOCTYPE html>
 <meta property="og:locale" content="zh_TW">
 <meta property="og:site_name" content="{NAME}">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{esc(FULL)}">
+<meta name="twitter:description" content="{esc(DESC)}">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7374EDFKBH"></script>
