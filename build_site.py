@@ -566,7 +566,6 @@ footer a{{color:#fff}}
 <a href="https://www.subsidyking.tw/"><strong>補助王</strong><span>中央與地方補助總查詢</span></a>
 <a href="{SENIOR}"><strong>高齡自主學習補助網</strong><span>高齡自主學習團體、案例與帶領人培訓</span></a>
 <a href="https://ltc.subsidyking.tw/"><strong>長照補助網</strong><span>長照服務申請流程與給付額度</span></a>
-<a href="https://home.subsidyking.tw/"><strong>網站總覽</strong><span>仁禾資訊管理網站一覽</span></a>
 </div>
 </div></section>
 </main>
@@ -639,7 +638,7 @@ lines = [f"# {NAME}", "", f"> {DESC}", "",
 for it in ITEMS:
     lines.append(f"- {it['title']}（{it['org']}）")
 lines += ["", "## 姐妹站", "- [補助王](https://www.subsidyking.tw/)", f"- [高齡自主學習補助網]({SENIOR})",
-          "- [長照補助網](https://ltc.subsidyking.tw/)", "- [網站總覽](https://home.subsidyking.tw/)", "", "維護：仁禾資訊管理", ""]
+          "- [長照補助網](https://ltc.subsidyking.tw/)", "", "維護：仁禾資訊管理", ""]
 open(os.path.join(HERE, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines))
 open(os.path.join(HERE, "favicon.svg"), "w", encoding="utf-8").write(
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#1f5a3a"/>'

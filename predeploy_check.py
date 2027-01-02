@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """部署前防呆：不得有舊公司名、個人姓名、LINE 連結、.pdf 連結；須有 GA4 與三行廣告；CNAME 正確。"""
-import glob, os, sys
+import glob, os, re, sys
 d = sys.argv[1] if len(sys.argv) > 1 else "."
 errs = []
 BAN = ["仁禾管理顧問", "劉靜渡", "line.me", "LINE 官方帳號", ".pdf", "PDF", "pdf"]
@@ -8,6 +8,8 @@ for p in glob.glob(os.path.join(d, "**", "*"), recursive=True):
     if not os.path.isfile(p) or "/.git/" in p or "/research/" in p or os.path.basename(p).startswith("shot_") or not p.endswith((".html", ".txt", ".xml", ".json", ".svg")):
         continue
     t = open(p, encoding="utf-8", errors="ignore").read()
+    if re.search(r"home\.subsidyking\.tw|回到網站總覽|集團網站總覽", t, re.I):
+        errs.append(f"{os.path.relpath(p, d)}: 不得連結到私人網站總覽")
     for b in BAN:
         if b in t:
             errs.append(f"{os.path.relpath(p, d)}: 含「{b}」")

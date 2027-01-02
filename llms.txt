@@ -53,6 +53,5 @@
 - [補助王](https://www.subsidyking.tw/)
 - [高齡自主學習補助網](https://web33.subsidyking.tw/)
 - [長照補助網](https://ltc.subsidyking.tw/)
-- [網站總覽](https://home.subsidyking.tw/)
 
 維護：仁禾資訊管理

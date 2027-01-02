@@ -233,6 +233,6 @@ for it in items:
     kind = "地方" if is_local(it) else "中央"
     lines.append(f"- [{it['title']}]({SITE}programs/{it['id']}.html)（{it['org']}，{kind}）")
 lines += ["", "## 姐妹站", "- [補助王](https://www.subsidyking.tw/)", "- [高齡自主學習補助網](https://web33.subsidyking.tw/)",
-          "- [長照補助網](https://ltc.subsidyking.tw/)", "- [網站總覽](https://home.subsidyking.tw/)", "", "維護：仁禾資訊管理", ""]
+          "- [長照補助網](https://ltc.subsidyking.tw/)", "", "維護：仁禾資訊管理", ""]
 open(os.path.join(HERE, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines))
 print("pages", len(items), "sitemap", len(urls))
